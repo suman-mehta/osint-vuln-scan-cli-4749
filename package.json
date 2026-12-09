@@ -1,0 +1,14 @@
+{
+  "name": "osint-vuln-scan-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "osint-vuln-scan": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "CLI tool for OSINT gathering and static code vulnerability scanning",
+  "keywords": ["osint","vulnerability","scanner","cli","node"],
+  "license": "MIT"
+}
